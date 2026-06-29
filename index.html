@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>📚 论文中译库</title>
+<style>
+  :root { --bg:#0f1115; --card:#1a1e27; --card2:#222735; --text:#e8ebf2; --muted:#98a2b5;
+          --accent:#5b9dff; --border:#2a3040; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         padding:max(16px,env(safe-area-inset-top)) 14px 40px; }
+  header { padding:8px 4px 18px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:13px; }
+  h2 { font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:1px;
+       margin:22px 4px 10px; }
+  .paper { display:block; background:var(--card); border:1px solid var(--border);
+           border-radius:14px; padding:16px 16px; margin-bottom:12px; text-decoration:none;
+           color:var(--text); transition:background .12s; }
+  .paper:active { background:var(--card2); }
+  .paper .t { font-size:16px; font-weight:600; line-height:1.4; }
+  .paper .m { color:var(--muted); font-size:12.5px; margin-top:7px; }
+  .empty { color:var(--muted); text-align:center; margin-top:60px; }
+  footer { color:var(--muted); font-size:11.5px; text-align:center; margin-top:30px; line-height:1.7; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📚 论文中译库</h1>
+  <div class="sub">共 1 篇 · 点开看「原文+逐段中译」· 每段点「译」显示中文</div>
+</header>
+<section><h2>VLA</h2><a class="paper" href="VLA/openvla.html">
+                 <div class="t">OpenVLA: An Open-Source Vision-Language-Action Model</div>
+                 <div class="m">VLA · 20.5 MB · 中译对照</div>
+               </a></section>
+<footer>原版排版保真 · 中文默认隐藏，点段落右上「译」展开<br>由 pdf_translate 工具生成</footer>
+</body>
+</html>
